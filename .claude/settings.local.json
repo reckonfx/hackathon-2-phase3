@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp:*)",
+      "Bash(uv init:*)",
+      "Bash(uv add:*)",
+      "Bash(uv pip install rich)"
+    ]
+  }
+}

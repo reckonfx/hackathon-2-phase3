@@ -24,3 +24,8 @@ secrets.json
 Thumbs.db
 .vscode/
 .idea/
+.env*.*
+# Ignore all env files
+.env
+.env.*
+!.env.example
